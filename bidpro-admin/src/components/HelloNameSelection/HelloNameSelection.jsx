@@ -13,7 +13,7 @@ export const HelloNameSelection = () => {
     JavaScript Code
     */
     const displayHelloMessage = () => {
-        setIsEven( numOfTimes%2 === 0 );
+        setIsEven( numOfTimes % 2 === 0 );
         setHelloNameMessage(
             `You will display "Hello ${name}" a total of ${numOfTimes} times.`
         );
@@ -46,9 +46,9 @@ export const HelloNameSelection = () => {
                     Number of Times:
                 </label>
                 <input type="number"
-                    className="fomr-control"
-                    id="ageInput"
-                    placeholder="Enter your age"
+                    className="form-control"
+                    id="numOfTimesInput"
+                    placeholder="Enter number of times"
                     value={numOfTimes}
                     onChange={e => setnumOfTimes(e.target.value)}
                 />

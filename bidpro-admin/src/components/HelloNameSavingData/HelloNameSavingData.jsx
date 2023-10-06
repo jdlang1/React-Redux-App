@@ -42,7 +42,7 @@ export const HelloNameSavingData = () => {
                     Age:
                 </label>
                 <input type="number"
-                    className="fomr-control"
+                    className="form-control"
                     id="ageInput"
                     placeholder="Enter your age"
                     value={age}
