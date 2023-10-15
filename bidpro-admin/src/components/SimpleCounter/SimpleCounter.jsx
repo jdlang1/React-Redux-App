@@ -4,15 +4,11 @@ export const SimpleCounter = () => {
     const[count, setCount] = useState(0);
 
     const addToCount = () => {
-        let ctr = count;
-        ctr ++;
-        setCount(ctr);
+        setCount(count + 1);
     }
 
     const subtractFromCount = () => {
-        let ctr = count;
-        ctr --;
-        setCount(ctr);
+        setCount(count - 1);
     }
 
 
