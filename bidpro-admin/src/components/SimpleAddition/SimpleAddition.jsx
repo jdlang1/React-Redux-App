@@ -3,17 +3,18 @@ import React, {useState} from "react";
 export const SimpleAddition = () => {
     const[num1, setNum1] = useState("");
     const[num2, setNum2] = useState("");
-    const[num3, setNum3] = useState("?");
+    const[total, setTotal] = useState("?");
 
-    const addNums = () => {
-        var sum = parseInt(num1) +parseInt(num2)
-        setNum3(sum);
+    const calculate = () => {
+        let numberOne = Number(num1);
+        let numberTwo = Number(num2);
+        setTotal(numberOne + numberTwo);
     }
 
     const clear = () => {
         setNum1("");
         setNum2("");
-        setNum3("?");
+        setTotal("?");
     }
 
 
@@ -21,28 +22,32 @@ export const SimpleAddition = () => {
         <div className="row">
             <div className="col-2">
                 <input type="text" 
-                    className="form-control" 
-                    // id="helloNameInput"
-                    // placeholder="Enter a name"
-                    value={num1}
-                    onChange={e => setNum1(e.target.value)}
+                className="form-control" 
+                value={num1}
+                onChange={e => setNum1(e.target.value)}
                 />
             </div>
             <div className="col-1 display-6">+</div>
             <div className="col-2 display-6">
                 <input type="text" 
-                    className="form-control" 
-                    value={num2}
-                    onChange={e => setNum2(e.target.value)}
+                className="form-control" 
+                value={num2}
+                onChange={e => setNum2(e.target.value)}
                 />
             </div>
             <div className="col-1 display-6">=</div>
-            <div className="col-1 display-6">{num3}</div>
+            <div className="col-1 display-6">{total}</div>
             <div className="col-2 d-grid">
-                <button className="btn btn-primary" onClick={addNums}>Calculate</button>
+                <button 
+                className="btn btn-primary" 
+                onClick={calculate}
+                >Calculate</button>
             </div>
             <div className="col-2 d-grid">
-                <button className="btn btn-danger" onClick={clear}>Clear</button>
+                <button 
+                className="btn btn-danger" 
+                onClick={clear}
+                >Clear</button>
             </div>
         </div>
         // <div className="row">
