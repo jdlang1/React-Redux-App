@@ -1,10 +1,12 @@
 import HomePage from "./pages/home/index";
 import AABidTypes from "./pages/american-airlines/bidtypes";
+import AAPilots from "./pages/american-airlines/pilots";
 import ASBidTypes from "./pages/alaska-airlines/bidtypes";
+import ASPilots from "./pages/alaska-airlines/pilots";
 import FABidTypes from "./pages/frontier-airlines/bidtypes";
 import UPBidTypes from "./pages/ups/bidtypes";
-import AAPilots from "./pages/american-airlines/pilots";
-import ASPilots from "./pages/alaska-airlines/pilots";
+
+
 
 
 import { Routes, Route } from "react-router-dom";
