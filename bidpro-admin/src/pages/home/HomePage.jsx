@@ -22,6 +22,9 @@ export const HomePage = () => {
                     <Link to="/frontier-airlines/bidtypes">Frontier Airlines - BidTypes</Link>
                 </li>
                 <li>
+                    <Link to="/frontier-airlines/pilots">Frontier Airlines - Pilots</Link>
+                </li>
+                <li>
                     <Link to="/ups/bidtypes">UPS - BidTypes</Link>
                 </li>
             </ul>
