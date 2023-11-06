@@ -4,7 +4,7 @@ import {Link} from "react-router-dom";
 export const HomePage = () => {
     return (
         <div>
-            <h1>My CIS117 BidPro Admin App</h1>
+            {/* <h1>My CIS117 BidPro Admin App</h1>
             <ul>
                 <li>
                     <Link to="/american-airlines/bidtypes">American Airlines - BidTypes</Link>
@@ -33,7 +33,7 @@ export const HomePage = () => {
                 <li>
                     <Link to="/examples/forms">Forms</Link>
                 </li>
-            </ul>
+            </ul> */}
         </div>
     );
 };
