@@ -1,9 +1,12 @@
 import React from "react";
-import {Link} from "react-router-dom";
+//import {Link} from "react-router-dom";
+import Jumbotron from "../../components/Jumbotron";
+
 
 export const HomePage = () => {
     return (
         <div>
+            <Jumbotron />
             {/* <h1>My CIS117 BidPro Admin App</h1>
             <ul>
                 <li>
