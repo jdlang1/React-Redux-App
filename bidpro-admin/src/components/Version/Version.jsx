@@ -1,10 +1,19 @@
 import React from "react";
+import PropTypes from "prop-types";
 
-export const Version = () => {
+/**
+ * View component that displays the Version header and hello message
+ */
+
+export function Version({current}) {
     return (
-        <div className="container-fluid text-center" style={{ flex: 1}}>
-            <h1>1.0.0</h1>
-            <small>Version</small>
+        <div className="col-6 col-lg-4 text-center">
+            <h1 className="display-3">{current}</h1>
+            <p className="text-muted">Version</p>
         </div>
-    )
+    );
+}
+
+Version.propTypes = {
+    current: PropTypes.string,
 }

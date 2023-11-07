@@ -36,3 +36,10 @@
     transform: rotate(360deg);
   }
 }
+
+.jumbotron {
+  padding: 4rm 2rem;
+  margin-bottom: 2rem;
+  background-color: var(--bs-light);
+  border-radius: 0.3rem;
+}

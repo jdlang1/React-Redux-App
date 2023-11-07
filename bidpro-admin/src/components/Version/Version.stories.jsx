@@ -5,5 +5,8 @@ export default {
     component: Version,
 }
 
-const Template = () => <Version />;
-export const Default = Template.bind({});
+const Template = (args) => <Version {...args}/>;
+export const ExampleWithVersion = Template.bind({});
+ExampleWithVersion.args = {
+    current: "1.1.0",
+};

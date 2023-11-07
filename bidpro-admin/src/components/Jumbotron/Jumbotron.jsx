@@ -1,22 +1,24 @@
 import React from "react";
-import Administration from "../Administration";
-import Version from "../Version";
+import PropTypes from "prop-types";
+//import { Administration } from "../Administration/Administration";
+//import {Version} from "../Version/Version";
 
-export const Jumbotron = () => {
-    const style = {
-        
-        
-    };
-
+/**
+ * View component that displays the hello message and version
+ */
+export function Jumbotron({administration, version}) {
     return (
-        <div  style={{ padding: '20px', display: 'flex', background: 'gray' }}>
-            <div>
-                <Administration />
-            </div>
-            <div>
-                <Version />
-            </div>
-             
+        <div className="jumbotron mt-3">
+            <section className="row">
+                {administration}
+                {version}
+            </section>
+                  
         </div>
-    )
+    );
+}
+//How do i pass in prop types for these two objects?
+Jumbotron.propTypes = {
+    administration: PropTypes.element/*<Administration />*/,
+    version: PropTypes.element /*<Version />*/,
 }
