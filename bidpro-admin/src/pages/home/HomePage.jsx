@@ -1,12 +1,19 @@
 import React from "react";
 //import {Link} from "react-router-dom";
 import Jumbotron from "../../components/Jumbotron";
+import { Administration } from "../../components/Administration/Administration";
+import {Version} from "../../components/Version/Version";
 
+let name = "Tom Jones";
+let current = "1.0.1"
 
 export const HomePage = () => {
     return (
         <div>
-            <Jumbotron />
+            <Jumbotron 
+            administration={<Administration name={name} />}
+            version={<Version current={current} />}
+            />
             {/* <h1>My CIS117 BidPro Admin App</h1>
             <ul>
                 <li>
