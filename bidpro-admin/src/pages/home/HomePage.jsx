@@ -3,9 +3,11 @@ import React from "react";
 import Jumbotron from "../../components/Jumbotron";
 import { Administration } from "../../components/Administration/Administration";
 import {Version} from "../../components/Version/Version";
+import Airline from "../../components/Airline";
 
 let name = "Tom Jones";
 let current = "1.0.1"
+const airlines = ["", "", "", ""]
 
 export const HomePage = () => {
     return (
@@ -14,6 +16,13 @@ export const HomePage = () => {
             administration={<Administration name={name} />}
             version={<Version current={current} />}
             />
+            <section className="row">
+                <Airline name="American Airlines"/>
+                <Airline name="Alaska Airlines"/>
+                <Airline name="Jetsuite"/>
+                <Airline name="UPS"/>
+            </section>
+            
             {/* <h1>My CIS117 BidPro Admin App</h1>
             <ul>
                 <li>
