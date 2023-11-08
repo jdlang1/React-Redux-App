@@ -3,25 +3,27 @@ import React from "react";
 import Jumbotron from "../../components/Jumbotron";
 import { Administration } from "../../components/Administration/Administration";
 import {Version} from "../../components/Version/Version";
-import Airline from "../../components/Airline";
+import {Airline} from "../../components/Airline/Airline";
 
 let name = "Tom Jones";
-let current = "1.0.1"
-const airlines = ["", "", "", ""]
+let current = "1.1.0"
 
 export const HomePage = () => {
     return (
-        <div>
-            <Jumbotron 
-            administration={<Administration name={name} />}
-            version={<Version current={current} />}
-            />
-            <section className="row">
-                <Airline name="American Airlines"/>
-                <Airline name="Alaska Airlines"/>
-                <Airline name="Jetsuite"/>
-                <Airline name="UPS"/>
-            </section>
+        <div className="container">
+            <div>
+                <Jumbotron 
+                    administration={<Administration name={name} />}
+                    version={<Version current={current} />}
+                />
+            </div>
+            
+            <div className="row">
+                <Airline name={"American Airlines"} path={"/american-airlines/bidtypes"} />
+                <Airline name={"Alaska Airlines"} path={"/alaska-airlines/bidtypes"} />
+                <Airline name={"Frontier Airlines"} path={"/frontier-airlines/bidtypes"} />
+                <Airline name={"UPS"} path={"/ups/bidtypes"} />
+            </div>
             
             {/* <h1>My CIS117 BidPro Admin App</h1>
             <ul>

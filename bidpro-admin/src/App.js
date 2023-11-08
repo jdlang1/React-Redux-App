@@ -12,8 +12,7 @@ import Forms from "./pages/examples/forms";
 
 import Footer from "./components/Footer";
 
-
-
+import "./App.css";
 
 import { Routes, Route } from "react-router-dom";
 

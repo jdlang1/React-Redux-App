@@ -1,6 +1,6 @@
 import React from "react";
 import PropTypes from "prop-types";
-import styles from "../../App.css";
+//import styles from "../../App.css";
 //import { Administration } from "../Administration/Administration";
 //import {Version} from "../Version/Version";
 
@@ -9,11 +9,10 @@ import styles from "../../App.css";
  */
 export function Jumbotron({administration, version}) {
     return (
-        <div className="jumbotron mt-3">
-            <section className="row">
+        <div className="row jumbotron mt-3">
+            
                 {administration}
                 {version}
-            </section>
                   
         </div>
     );
