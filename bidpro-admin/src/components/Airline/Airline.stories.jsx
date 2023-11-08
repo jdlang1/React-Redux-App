@@ -1,15 +1,25 @@
 import React from "react";
 import { Airline } from "./Airline";
+import { BrowserRouter as Router} from 'react-router-dom';
 
 export default {
     title: "Components/Airline",
     component: Airline,
 }
 
-const Template = (args) => <Airline {...args} />;
-export const ExampleWithName = Template.bind({});
+const Template = (args) => (
+    <Router>
+        <div className="container">
+            <div className="row">
+                <Airline {...args} />
+            </div>
+        </div>
+    </Router> 
+);
+export const ExampleWithNameAndPath = Template.bind({});
 
-ExampleWithName.args = {
-    name: "UPS",
+ExampleWithNameAndPath.args = {
+    name: "American Airlines",
+    path: "/american-airlines/bidtypes",
 };
 
