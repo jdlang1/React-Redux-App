@@ -2,6 +2,8 @@
 import 'bootstrap/dist/css/bootstrap.min.css';
 import "../src/App.css";
 
+import "../node_modules/bootstrap/dist/js/bootstrap.bundle.js";
+
 
 /** @type { import('@storybook/react').Preview } */
 const preview = {

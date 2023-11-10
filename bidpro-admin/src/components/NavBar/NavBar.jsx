@@ -1,31 +1,34 @@
 import React from "react";
-import { Logo } from "../Logo/Logo";
-import { NavBarDropDown } from "../NavBarDropDown/NavBarDropDown"
+import {NavBarDropDown} from "../NavBarDropDown/NavBarDropDown"
+//import { Link } from "react-router-dom";
+import PropTypes from "prop-types";
 
-export function NavBar() {
+export const NavBar = ({dropDowns}) => {
     return (
-        // <nav class="navbar navbar-expand-lg justify-content-between custom-navbar">
-        //     <Logo />
-        //     <div className="navbar-nav">
-        //         <ul className="navbar-nav">
-        //             <NavBarDropDown name={"American Airlines"}/> 
-        //             <NavBarDropDown name={"Alaska Airlines"}/> 
-        //             <NavBarDropDown name={"Frontier Airlines"}/> 
-        //             <NavBarDropDown name={"UPS"}/>
-        //         </ul>
-        //     </div>
-        // </nav>
-<nav class="navbar navbar-expand-lg">
-<div className="navbar-nav">
-    <ul className="navbar-nav">
-        <NavBarDropDown name={"American Airlines"}/> 
-        <NavBarDropDown name={"Alaska Airlines"}/> 
-        <NavBarDropDown name={"Frontier Airlines"}/> 
-        <NavBarDropDown name={"UPS"}/>
-    </ul>
-</div>
-</nav>
-
-        
+    <div 
+        className="collapse navbar-collapse justify-content-end" 
+        id="navbarSupportedContent"
+    >
+        <ul className="navbar-nav">
+            {dropDowns.map((args, i) => {
+                return <NavBarDropDown key={i} {...args} />
+            })}
+        </ul>
+    </div>
+    // <div>    
+    //     <li class="nav-item dropdown">
+    //         <a class="nav-link dropdown-toggle navbar-brand" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    //             {name}
+    //         </a>
+    //         <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+    //             <a clasName="dropdown-item" href="#">BidTypes</a>
+    //             <a className="dropdown-item" href="#">Pilots</a>
+    //         </div>
+    //     </li>
+    // </div>
     );
+}
+//Define the prop types for this component
+NavBar.propTypes = {
+    dropDowns: PropTypes.array.isRequired,
 }

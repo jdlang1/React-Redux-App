@@ -1,10 +1,15 @@
 import React from "react";
-import logo from "../../images/BidProLogo.png";
+//import logo from "../../images/BidProLogo.png";
 
-export function Logo() {
-    return (
-        <div>
-            <img src={logo} />
-        </div>
-    );
-}
+/**
+ * View Component that displays the BidPro logo
+ */
+
+export const Logo = () => <img src="/BidProLogo.png" alt="BidPro Logo" />
+// {
+//     return (
+//         <div>
+//             <img src={logo} />
+//         </div>
+//     );
+// }
