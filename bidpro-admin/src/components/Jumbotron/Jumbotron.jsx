@@ -19,6 +19,6 @@ export function Jumbotron({administration, version}) {
 }
 //How do i pass in prop types for these two objects?
 Jumbotron.propTypes = {
-    administration: PropTypes.element/*<Administration />*/,
-    version: PropTypes.element /*<Version />*/,
+    administration: PropTypes.element.isRequired/*<Administration />*/,
+    version: PropTypes.element.isRequired /*<Version />*/,
 }

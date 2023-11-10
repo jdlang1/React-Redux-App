@@ -52,3 +52,7 @@
 .custom-navbar .navbar-brand {
   color: lightgray;
 }
+
+.bg-light {
+  background-color: #83a4c4 !important;
+}

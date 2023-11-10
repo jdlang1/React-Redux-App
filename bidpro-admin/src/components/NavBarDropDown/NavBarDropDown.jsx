@@ -1,39 +1,50 @@
-import React, { useState } from "react";
-import PropTypes from "prop-types";
+import React from "react";
+import PropTypes from "prop-types"
+import { Link } from "react-router-dom";
 
-export function NavBarDropDown({name}) {
-    const [isOpen, setIsOpen] = useState(false);
-    const toggleDropDown = () => {
-        setIsOpen(!isOpen);
-    }
+//import { Logo } from "../Logo/Logo";
+//import { NavBarDropDown } from "../NavBarDropDown/NavBarDropDown"
 
-    return (
-    <div>    
-        {/* <div className="navbar-dropdown">
-            <button onClick={toggleDropDown} className="btn btn-secondary dropdown-toggle" >
-                {name}
-            </button>
-            {isOpen && (
-                <div className="dropdown-menu" >
-                    <a clasName="dropdown-item" href="#">BidTypes</a>
-                    <a className="dropdown-item" href="#">Pilots</a>
-                </div>
-            )}   
-        </div> */}
+export const NavBarDropDown = ({
+    airlineName,
+    bidTypesPath,
+    pilotsPath
+}) => (
+    <li className="nav-item dropdown d-inline-block">
+        <a 
+            className="nav-link dropdown-toggle text-light" 
+            href="/"
+            id="navbarDropdown"
+            role="button"
+            data-bs-toggle="dropdown"
+            aria-expanded="false"
+        >
+            {airlineName}
+        </a>
+        <ul 
+            className="dropdown-menu dropdown-menu-end"
+            aria-labelledby="navbarDropDown"
+        >
+            <li>
+                <Link className="dropdown-item"  to={bidTypesPath}>
+                    BidTypes
+                </Link>
+            </li>
+            <li>
+                <hr className="dropdown-divider" />
+            </li>
+            <li>
+                <Link className="dropdown-item" to={pilotsPath}>
+                    Pilots
+                </Link>
+            </li>
+        </ul>
+    </li>
+);
 
-        <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle navbar-brand" href="#" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
-                {name}
-            </a>
-            <div class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
-                <a clasName="dropdown-item" href="#">BidTypes</a>
-                <a className="dropdown-item" href="#">Pilots</a>
-            </div>
-        </li>
-    </div>
-    );
-}
-
-NavBarDropDown.propTypes = {
-    name: PropTypes.string
+//Add in the Prop Types
+NavBarDropDown.propTypes= {
+    airlineName: PropTypes.string.isRequired,
+    bidTypesPath: PropTypes.string.isRequired,
+    pilotsPath: PropTypes.string.isRequired,
 }
