@@ -24,8 +24,11 @@ export const HomePage = () => {
                 <Airline name={"Frontier Airlines"} path={"/frontier-airlines/bidtypes"} />
                 <Airline name={"UPS"} path={"/ups/bidtypes"} />
             </div>
+
+
             
-            {/* <h1>My CIS117 BidPro Admin App</h1>
+            {/* 
+            <h1>My CIS117 BidPro Admin App</h1>
             <ul>
                 <li>
                     <Link to="/american-airlines/bidtypes">American Airlines - BidTypes</Link>
@@ -49,12 +52,14 @@ export const HomePage = () => {
                     <Link to="/ups/bidtypes">UPS - BidTypes</Link>
                 </li>
             </ul>
+            
             <h2>Examples</h2>
             <ul>
                 <li>
                     <Link to="/examples/forms">Forms</Link>
                 </li>
-            </ul> */}
+            </ul> 
+            */}
         </div>
     );
 };

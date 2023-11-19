@@ -1,4 +1,5 @@
 import React from "react";
+import PropTypes from "prop-types";
 
 export const ContactOutput = ({contact}) => {
     return (
@@ -8,4 +9,12 @@ export const ContactOutput = ({contact}) => {
             <p>{contact ? contact.phoneNumber : ""}</p>
         </div>
     );
+}
+
+ContactOutput.propTypes = {
+    contact: PropTypes.shape({
+        name: PropTypes.string,
+        email: PropTypes.string,
+        phoneNumber: PropTypes.string
+    })
 }

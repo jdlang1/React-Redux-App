@@ -56,3 +56,28 @@
 .bg-light {
   background-color: #83a4c4 !important;
 }
+
+.column {
+  display: flex;
+  justify-content: flex-end;
+  flex-direction: column;
+}
+
+.col-centered {
+  vertical-align: middle;
+}
+
+.button-color-1 {
+  background-color: #6a94be;
+  color: beige;
+}
+
+.button-color-2 {
+  background-color: #83a4c4;
+  color: beige;
+}
+
+.button-column {
+  text-align: right;
+  width: 200px;
+}

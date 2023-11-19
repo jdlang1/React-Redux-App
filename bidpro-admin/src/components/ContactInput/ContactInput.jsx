@@ -1,4 +1,5 @@
 import React, {useState} from "react";
+import PropTypes from "prop-types";
 
 
 export const ContactInput = ({addContact}) => {
@@ -17,6 +18,7 @@ export const ContactInput = ({addContact}) => {
 
     const handleSubmit = (e) => {
         e.preventDefault();
+        //console.log(contactInfo);
         addContact(contactInfo)
     }
 
@@ -63,4 +65,8 @@ export const ContactInput = ({addContact}) => {
             </form>
         </div>
     );
+}
+
+ContactInput.propTypes = {
+    addContact: PropTypes.func.isRequired
 }
