@@ -11,6 +11,7 @@ export const NavBar = ({dropDowns}) => {
     >
         <ul className="navbar-nav">
             {dropDowns.map((args, i) => {
+                //console.log(args);
                 return <NavBarDropDown key={i} {...args} />
             })}
         </ul>
@@ -30,5 +31,11 @@ export const NavBar = ({dropDowns}) => {
 }
 //Define the prop types for this component
 NavBar.propTypes = {
-    dropDowns: PropTypes.array.isRequired,
+    dropDowns: PropTypes.arrayOf(
+        PropTypes.shape({
+            airlineName: PropTypes.string.isRequired,
+            bidTypesPath: PropTypes.string.isRequired,
+            pilotsPath: PropTypes.string.isRequired,
+        })
+    ).isRequired,
 }

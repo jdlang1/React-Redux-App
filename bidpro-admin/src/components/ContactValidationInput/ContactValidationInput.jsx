@@ -1,5 +1,6 @@
 import React from "react";
 import { useFormik } from "formik";
+import PropTypes from "prop-types";
 
 const validate = (values) => {
     const errors = {};
@@ -37,7 +38,11 @@ export const ContactValidationInput = ({addContact}) => {
         },
         validate,
         onSubmit: (values) => {
-            addContact(values);
+            const phoneNumberAsString = String(values.phoneNumber);
+            // console.log(values);
+            // console.log({...values, phoneNumber: phoneNumberAsString});
+            //addContact(values);
+            addContact({...values, phoneNumber: phoneNumberAsString});
         }
     });
 
@@ -46,7 +51,7 @@ export const ContactValidationInput = ({addContact}) => {
         <div className="form-group">
             <form onSubmit={formik.handleSubmit}>
                 <div>
-                    <h3>Contact Form</h3>
+                    <h3>Contact Form Validation</h3>
                 </div>
                 <div className="mt-1">
                     <input 
@@ -95,4 +100,8 @@ export const ContactValidationInput = ({addContact}) => {
             </form>
         </div>
     );
+}
+
+ContactValidationInput.propTypes = {
+    addContact: PropTypes.func.isRequired
 }
