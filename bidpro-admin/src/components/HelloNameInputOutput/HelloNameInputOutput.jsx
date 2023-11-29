@@ -1,9 +1,14 @@
 import React, {useState} from "react";
 
+import { useSelector } from "react-redux";
+import { selectCount } from "../../redux/counterSlice";
+
 export const HelloNameInputOutput = () => {
 /*
 JS Code
 */
+const count = useSelector(selectCount);
+
     const [firstName, setFirstName] = useState("");
     const [lastName, setLastName] = useState("");
     const [helloNameMessage, setHelloNameMessage] = useState("");
@@ -44,6 +49,7 @@ JSX Code(HTML)
             <p>
                 {helloNameMessage}
             </p>
+            <h1>Counter: {count}</h1>
         </>
     );
 };
