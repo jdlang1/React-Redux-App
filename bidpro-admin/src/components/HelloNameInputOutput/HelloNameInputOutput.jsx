@@ -7,7 +7,7 @@ export const HelloNameInputOutput = () => {
 /*
 JS Code
 */
-const count = useSelector(selectCount);
+    const count = useSelector(selectCount);
 
     const [firstName, setFirstName] = useState("");
     const [lastName, setLastName] = useState("");
