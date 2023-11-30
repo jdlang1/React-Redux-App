@@ -5,8 +5,16 @@ import { BidType } from "../BidType/BidType";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faFilter, faPlus, faRotate } from "@fortawesome/free-solid-svg-icons";
 
+import { useSelector } from "react-redux";
+import { selectBidTypes } from "../../redux/bidTypeSlice";
 
-export const BidTypesList = ({bidTypes}) => {
+
+export const BidTypesList = ({airline, bidTypes}) => {
+    const allBidTypes = useSelector(selectBidTypes);
+    if(allBidTypes && allBidTypes.length > 0 ) {
+        bidTypes = allBidTypes.filter(bidType => bidType.airline === airline)
+    }
+
     return (
         <div className="table-responsive">
             <section className="flex-table">

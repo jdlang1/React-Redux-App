@@ -10,7 +10,7 @@ export const ASBidTypes = () => {
         <div className="container">
             <h1>Alaska Airlines - BidTypes</h1>
             {/* <HelloNameSavingData /> */}
-            <BidTypesList bidTypes={[]}/>
+            <BidTypesList airline ="AS" bidTypes={[]}/>
             <Link to="/">Home</Link>
         </div>
     );
