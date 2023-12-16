@@ -102,3 +102,20 @@
   text-align: center;
   padding:  1px;
 }
+
+.flex-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.flex-top {
+  align-self: flex-start
+}
+
+.flex-id {
+  padding-right: 6px;
+}
+
+.bold {
+  font-weight: bold;
+}
